@@ -1,0 +1,35 @@
+{
+  "display_information": {
+    "name": "telegram-intro-helper",
+    "description": "Creates Telegram intro groups from /intro",
+    "background_color": "#1A1D29",
+    "long_description": "Owner: Anthony Fahden. This app helps partner-facing teams create Telegram intro groups from Slack quickly and consistently. It creates a new group, keeps prior history visible for new members, generates an invite link, and returns that link to the requester."
+  },
+  "features": {
+    "slash_commands": [
+      {
+        "command": "/intro",
+        "url": "https://example.com/ignored-in-socket-mode",
+        "description": "Create Telegram intro group and return invite link",
+        "usage_hint": "partner-name",
+        "should_escape": false
+      }
+    ],
+    "bot_user": {
+      "display_name": "Telegram Intro Helper",
+      "always_online": false
+    }
+  },
+  "oauth_config": {
+    "scopes": {
+      "bot": [
+        "commands"
+      ]
+    }
+  },
+  "settings": {
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": true,
+    "token_rotation_enabled": false
+  }
+}
